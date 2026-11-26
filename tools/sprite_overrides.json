@@ -1,0 +1,15 @@
+{
+  "_comment": "Hand-written cleanup overrides, in art/clean pixel coordinates (384 x 384). clear_pockets: enclosed light pockets (background trapped inside the silhouette) lying fully inside a rect become transparent. Shallow pockets (<= 2 art px from the outside) are always cleared; deep ones (eye highlights, glare, earrings, the glass) are kept unless listed here.",
+  "clear_pockets": [
+    {
+      "keys": "*",
+      "rect": [
+        184,
+        285,
+        214,
+        327
+      ],
+      "note": "white sliver between her legs"
+    }
+  ]
+}

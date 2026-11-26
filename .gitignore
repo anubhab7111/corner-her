@@ -1,0 +1,8 @@
+# build output
+build/
+
+# private source material - never commit
+_chat.txt
+
+# clangd index
+.cache/

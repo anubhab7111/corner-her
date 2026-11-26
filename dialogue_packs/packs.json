@@ -1,0 +1,14 @@
+{
+  "default_pack": "verbatim",
+  "packs": [
+    {
+      "id": "composed",
+      "path": "composed/manifest.json"
+    },
+    {
+      "id": "verbatim",
+      "path": "verbatim/manifest.json"
+    }
+  ],
+  "mix_mode_hint": "set active_pack to 'mixed' to draw from both"
+}

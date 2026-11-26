@@ -1,0 +1,25 @@
+# systemd user service: an alternative to `exec-once = sakshi` in hyprland.conf.
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now sakshi.service
+[Unit]
+Description=Sakshi desktop companion overlay
+Documentation=file://@CMAKE_CURRENT_SOURCE_DIR@/README.md
+# Start with the graphical session; needs WAYLAND_DISPLAY etc. in the user manager's
+# environment (Hyprland: `exec-once = systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE`).
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=@CMAKE_INSTALL_FULL_BINDIR@/sakshi
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=5
+# The app never touches the network; make that a guarantee.
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+Slice=app-graphical.slice
+
+[Install]
+WantedBy=graphical-session.target

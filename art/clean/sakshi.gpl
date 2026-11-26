@@ -1,0 +1,32 @@
+GIMP Palette
+Name: sakshi
+Columns: 8
+#
+  2   2   2	base 0
+ 13   8  10	base 1
+ 20  12  12	base 2
+ 19  15  19	base 3
+ 29  18  18	base 4
+ 29  25  28	base 5
+ 34  26  35	base 6
+ 32  28  31	base 7
+ 40  26  25	base 8
+ 31  35  60	base 9
+ 54  36  33	base 10
+ 59  49  52	base 11
+ 84  40  30	base 12
+ 70  47  42	base 13
+ 47  55  86	base 14
+ 61  73 105	base 15
+124  59  38	base 16
+ 83  98 128	base 17
+163  84  61	base 18
+180 105  67	base 19
+144 127 130	base 20
+204 148  83	base 21
+214 196 189	base 22
+252 249 248	base 23
+114  55  72	accent 0
+206  89  67	accent 1
+146 134 144	accent 2
+240 121 107	accent 3

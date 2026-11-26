@@ -1,0 +1,135 @@
+{
+  "size_px": [
+    1254,
+    1254
+  ],
+  "format": "RGB, white background, AI 'fake pixel art' (not on a true grid)",
+  "keys": [
+    {
+      "file": "neutral.png",
+      "source": "sprites/Curly-Haired Chibi Portrait Sprite.png",
+      "note": "main neutral (original base) - everything aligns to this"
+    },
+    {
+      "file": "neutral_alt.png",
+      "source": "sprites/Pixel-Art Woman in Cozy Denim.png",
+      "note": "neutral edit, nearly identical to neutral"
+    },
+    {
+      "file": "talk.png",
+      "source": "sprites/Talking Chibi Woman in Pixel Art.png",
+      "note": "mouth open, matches neutral exactly"
+    },
+    {
+      "file": "happy.png",
+      "source": "sprites/Cheerful Pixel Chibi in Flared Jeans.png",
+      "note": "^^ eyes, open-mouth smile, blush"
+    },
+    {
+      "file": "loving.png",
+      "source": "sprites/Shy Pixel-Art Character with Glossy Eyes.png",
+      "note": "blush, soft smile, hands together at chest"
+    },
+    {
+      "file": "loving_alt.png",
+      "source": "sprites/Happy Chibi Portrait with Curly Hair.png",
+      "note": "^^ eyes, soft closed-mouth smile, arms down"
+    },
+    {
+      "file": "caring.png",
+      "source": "sprites/Shy Chibi Girl with Water Glass.png",
+      "note": "holding water glass in both hands, blush"
+    },
+    {
+      "file": "sassy.png",
+      "source": "sprites/Sassy Side-Eye Pixel Chibi.png",
+      "note": "arms crossed, pout, side-eye"
+    },
+    {
+      "file": "sleepy.png",
+      "source": "sprites/Sleepy Pixel Art Woman Portrait.png",
+      "note": "half-down lids, tired but awake (candidate B, chosen over C 'Sleepy Chibi Woman in Glasses.png')"
+    },
+    {
+      "file": "hug.png",
+      "source": "sprites/Pixel Chibi Girl Offering a Hug.png",
+      "note": "extra: arms open for a hug"
+    },
+    {
+      "file": "teary.png",
+      "source": "sprites/Teary Chibi Girl in Glasses.png",
+      "note": "extra: teary 'missing you' face"
+    },
+    {
+      "file": "rejected/wave_upright_glass.png",
+      "source": "sprites/Cheerful Pixel-Art Woman Waving.png",
+      "note": "rejected: wave, hand upright, glass leaked in"
+    },
+    {
+      "file": "rejected/wave_tilted_glass.png",
+      "source": "sprites/Cheerful Pixel Art Waving Woman.png",
+      "note": "rejected: wave, hand tilted, glass leaked in"
+    },
+    {
+      "file": "rejected/hmph_wave_glass.png",
+      "source": "sprites/Chibi Pixel Art_ Pouty Hmph Expression.png",
+      "note": "rejected: hmph face but waving + glass"
+    },
+    {
+      "file": "rejected/surprised_wave_glass.png",
+      "source": "sprites/Sparkling Chibi Surprise Wave.png",
+      "note": "rejected: surprised face but waving + glass"
+    },
+    {
+      "file": "blink.png",
+      "source": "sprites/Calm Closed-Eyes Pixel Sprite.png",
+      "note": "eyes closed, thin curved lines inside lenses"
+    },
+    {
+      "file": "wave1.png",
+      "source": "sprites/Cheerful Waving Pixel Avatar.png",
+      "note": "wave, open eyes, hand more upright, no glass, no motion lines"
+    },
+    {
+      "file": "wave2.png",
+      "source": "sprites/Waving Pixel Art Woman Avatar.png",
+      "note": "wave, open eyes, hand slightly more tilted, no glass, no motion lines"
+    },
+    {
+      "file": "rejected/talk_old_drifted.png",
+      "source": "sprites/Speaking Chibi Avatar Sprite.png",
+      "note": "old talk, face drifted"
+    },
+    {
+      "file": "rejected/blink_happy_eyes.png",
+      "source": "sprites/Happy Curly-Haired Pixel Portrait.png",
+      "note": "old blink, ^^ eyes"
+    },
+    {
+      "file": "rejected/blink_thick_bars.png",
+      "source": "previous art/keys version",
+      "note": "replaced"
+    },
+    {
+      "file": "rejected/wave1_happy_eyes.png",
+      "source": "previous art/keys version",
+      "note": "replaced"
+    },
+    {
+      "file": "rejected/wave2_happy_eyes_motionlines.png",
+      "source": "previous art/keys version",
+      "note": "replaced"
+    },
+    {
+      "file": "rejected/wave_happy_eyes_retry.png",
+      "source": "sprites/Cheerful Pixel Art Waving Avatar.png",
+      "note": "retry still had ^^ eyes"
+    },
+    {
+      "file": "rejected/sleepy_old_wide_body.png",
+      "source": "sprites/Sleepy Chibi Girl in Glasses.png",
+      "note": "old sleepy, wider body"
+    }
+  ],
+  "missing": []
+}

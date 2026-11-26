@@ -1,0 +1,84 @@
+{
+  "clean": {
+    "neutral": {
+      "sha": "1f6c1490da34dffe003c208ab31b80685833a0ea3b0fd9c9a02bdaadc7d04eb1",
+      "key_sha": "d0c5893f71946548bbe7dfe1e49188305bece62e2b1b7c21ac608857daf6f28c"
+    },
+    "talk": {
+      "sha": "5fce052650d8ef798056b2b2c1da2f27e80bfa000fab36f0a2ba26fd4bfc40b1",
+      "key_sha": "f849332fe5fc9171bf8650b87f07e57ad885c4ec4eba5d129fc1fbc20e8dfe28"
+    },
+    "happy": {
+      "sha": "8c40f47213ed1b3d42148d615e37298a187c68db54c15d10d293399518caee4f",
+      "key_sha": "7d110eedbb27c6b730ba3f258e8b5eb36782a784906350e0907fd49186dd3bcb"
+    },
+    "loving": {
+      "sha": "3ab9f37fe0a81fd98976f2dfa9407c6135578ba36b239ba00f695da6d3db74a7",
+      "key_sha": "ba1ed2e5a05277d85945fced9d4f8aef525118ba0b7a5e5796e9d6acd7d245e3"
+    },
+    "loving_alt": {
+      "sha": "e7dfd6fc7616228c96b377712f32ea14b67e93f378b853911eb8dbcd9e696f20",
+      "key_sha": "8a2a7fd916d10802de19f393fe74070dcf7c802ca067fee316b4e966ea449ff4"
+    },
+    "caring": {
+      "sha": "4fe2df4631622d5c2a189ad9d4d0b473ac58c7405c7228d4cd6e89c5e326008d",
+      "key_sha": "911ffabc2995170ad6f08455268837ed9a9a9b5d59b9ac9a52d70a6f5c37e748"
+    },
+    "sassy": {
+      "sha": "586a730df001165b8759a347bc43cec8cc6efd9f94d04ad5b9d1c52f6ef930c7",
+      "key_sha": "359055183781b784548465742ed5cc3f4c056cd1622209c8bf54d40beb0b52fa"
+    },
+    "sleepy": {
+      "sha": "21590fabb7a96b3309cf0e6349f9e807095036ce1bdf795b2bd3caee7046a1ee",
+      "key_sha": "68f2e6ceed0aa47b8f241ef5ac6236f0911f40580ebcd652f302fea1b13d2ef4"
+    },
+    "hug": {
+      "sha": "27189216de03fd8fa5e14faaa50878a8ae72d5c11148f7439636522b59e242da",
+      "key_sha": "76437323fac0cf8cb6d66145ff57f2e01209508a3679613cd26e2b3bc95f3dc9"
+    },
+    "teary": {
+      "sha": "314fde0af33c46661fa765f1d8da8b475c114a9798b4aa09a8f55b1aa3b03c61",
+      "key_sha": "785f94f317c731f16a64dd220c5e9d33c58b52facaf63236cf6f0cee77094b59"
+    },
+    "blink": {
+      "sha": "5e34e1574daea62622d858901ef4d654dd6601bd59859f2e49978f6145a0ba86",
+      "key_sha": "5e01ad183f03c35ace98d2de78bcace85eb2a348b670e21631d2707d403fe143"
+    },
+    "wave1": {
+      "sha": "5fa044102fe0d13443b62c85d43ad1b93c93822b6480859006488a096cf21769",
+      "key_sha": "8105f37d7cadb117d014e0c47c8c06d63743e4924abdd2cb5994aad3b4084321"
+    },
+    "wave2": {
+      "sha": "745529012550d6b8bd938401fc26cf12d12b67551f8df5299188c614ad3f910b",
+      "key_sha": "3834c23a4ffec37381c3118502495b86a7be10f6c3080cf5ba692ff21fde211e"
+    }
+  },
+  "clips": [
+    "caring",
+    "happy",
+    "idle",
+    "loving",
+    "loving_hug",
+    "loving_teary",
+    "neutral",
+    "sassy",
+    "sleepy",
+    "talk",
+    "wave"
+  ],
+  "docked": {
+    "clips": [
+      "caring",
+      "happy",
+      "idle",
+      "loving",
+      "loving_hug",
+      "loving_teary",
+      "neutral",
+      "sassy",
+      "sleepy",
+      "talk",
+      "wave"
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "verbatim",
+  "name": "Sakshi – exact from chat",
+  "description": "Her real messages, copied exactly (spelling and emoji untouched). Other people's names and private details filtered out.",
+  "character": "sakshi",
+  "language": "hinglish-romanized",
+  "source": "chat-verbatim",
+  "dialogues_file": "dialogues.json",
+  "display": {
+    "normalize_text": false,
+    "emoji_font": "Noto Color Emoji"
+  },
+  "triggers": {
+    "morning": {
+      "mood": "happy",
+      "count": 19
+    },
+    "lunch_dinner": {
+      "mood": "caring",
+      "count": 20
+    },
+    "break_water": {
+      "mood": "caring",
+      "count": 19
+    },
+    "late_night": {
+      "mood": "sleepy",
+      "count": 19
+    },
+    "checkin": {
+      "mood": "happy",
+      "count": 19
+    },
+    "scold_tease": {
+      "mood": "sassy",
+      "count": 23
+    },
+    "affection": {
+      "mood": "loving",
+      "count": 22
+    },
+    "cheer": {
+      "mood": "happy",
+      "count": 14
+    },
+    "busy_bye": {
+      "mood": "neutral",
+      "count": 14
+    }
+  },
+  "total_lines": 169,
+  "assets": {
+    "character_dir": "../../assets/characters/sakshi",
+    "frame_pattern": "<mood>/frame_%03d.png",
+    "size": [
+      384,
+      384
+    ],
+    "anchor": "bottom",
+    "fallback": "procedural-placeholder",
+    "moods": {
+      "idle": {
+        "fps": 8,
+        "loop": true,
+        "frames": 24
+      },
+      "neutral": {
+        "fps": 8,
+        "loop": true,
+        "frames": 24
+      },
+      "talk": {
+        "fps": 8,
+        "loop": true,
+        "frames": 16
+      },
+      "happy": {
+        "fps": 8,
+        "loop": true,
+        "frames": 8
+      },
+      "loving": {
+        "fps": 6,
+        "loop": true,
+        "frames": 12,
+        "variants": [
+          "loving",
+          "loving_hug",
+          "loving_teary"
+        ]
+      },
+      "caring": {
+        "fps": 4,
+        "loop": true,
+        "frames": 8
+      },
+      "sassy": {
+        "fps": 4,
+        "loop": true,
+        "frames": 4
+      },
+      "sleepy": {
+        "fps": 4,
+        "loop": true,
+        "frames": 12
+      },
+      "wave": {
+        "fps": 5,
+        "loop": false,
+        "frames": 6
+      }
+    },
+    "scale": 1,
+    "bubble_target": [
+      198,
+      24
+    ],
+    "docked": {
+      "character_dir": "../../assets/characters/sakshi_256",
+      "size": [
+        256,
+        256
+      ],
+      "scale": 1,
+      "bubble_target": [
+        133,
+        16
+      ]
+    }
+  }
+}
